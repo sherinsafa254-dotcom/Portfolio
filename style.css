@@ -1,0 +1,226 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: white;
+    color: gray;
+}
+
+
+.navbar {
+    background-color: purple;
+    color: white;
+    padding: 15px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: pink;
+    font-size: 28px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 16px;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: pink;
+}
+
+
+.profile {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 60px 10%;
+    gap: 30px;
+}
+
+.profile-text {
+    max-width: 550px;
+}
+
+.profile-text h1 {
+    font-size: 40px;
+    color: pink;
+}
+
+.profile-text h1 span {
+    color: palevioletred;
+}
+
+.profile-text h2 {
+    color: purple;
+}
+
+.profile-text p {
+    line-height: 1.8;
+    color: gray;
+}
+
+
+
+.profile-image img {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 6px solid pink;
+}
+
+
+
+
+.btn {
+    display: inline-block;
+    background-color:peachpuff;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    margin-top: 15px;
+}
+
+.btn:hover {
+    background-color: palevioletred;
+}
+
+
+.container {
+    width: 85%;
+    margin: 40px auto;
+}
+
+
+
+.heading {
+    text-align: center;
+    color: purple;
+    font-size: 32px;
+}
+
+.intro {
+    text-align: center;
+    line-height: 1.8;
+    color: gray;
+    margin-bottom: 30px;
+}
+
+
+/* CARDS */
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.card {
+    background-color: white;
+    padding: 25px;
+    width: 45%;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(100, 40, 120, 0.12);
+    border-bottom: 4px solid pink;
+}
+
+.card h2 {
+    color: purple;
+}
+
+.card h3 {
+    color: palevioletred;
+}
+
+.card p {
+    color: gray;
+    line-height: 1.7;
+}
+
+
+
+.contact-card {
+    width: 70%;
+    margin: 30px auto;
+}
+
+.map-heading {
+    color: purple;
+    text-align: center;
+    margin-top: 40px;
+}
+
+.map-container {
+    width: 100%;
+    margin: 20px auto;
+    text-align: center;
+}
+
+.map-container iframe {
+    border-radius: 12px;
+}
+
+
+
+
+footer {
+    background-color:purple;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 50px;
+}
+
+
+
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .nav-links a {
+        margin: 8px;
+        font-size: 14px;
+    }
+
+    .profile {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 35px 5%;
+    }
+
+    .profile-text h1 {
+        font-size: 30px;
+    }
+
+    .profile-image img {
+        width: 180px;
+        height: 180px;
+    }
+
+    .container {
+        width: 90%;
+    }
+
+    .card {
+        width: 100%;
+    }
+
+    .contact-card {
+        width: 100%;
+    }
+}
